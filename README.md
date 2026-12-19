@@ -65,3 +65,9 @@ adb -s emulator-5554 shell am start -n ma.projet.soapclient/.MainActivity
 
 ### 5. Liste après suppression du compte `2`
 ![Liste après suppression](docs/screenshots/05-apres-suppression.png)
+
+## Capture d'écran d'exécution
+
+Commande exécutée : `.\gradlew.bat testDebugUnitTest`
+
+![Capture d'exécution - tp14-micro](screenshots/execution.png)
